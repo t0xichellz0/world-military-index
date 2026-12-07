@@ -543,7 +543,7 @@ export const PROFILES = {
       has_triad: field(false),
     },
     combat: {
-      major_wars: field('Direct fighting with the Houthis in Yemen and Houthi attacks on Saudi territory (2026), following Iranian attacks on Saudi territory in February 2026; 2026 events are not yet coded by UCDP, so this classification is our assessment.'),
+      major_wars: field('Direct party to the 2026 Iran war: reported Saudi air strikes on Iran (March 2026, not publicly acknowledged) and joint strikes with the US on Iran-backed militias in Iraq (July 2026), after Iranian attacks on Saudi territory. Open fighting with the Houthis in Yemen resumed from July 2026, including Saudi air strikes and Houthi attacks on Saudi Arabia (Reuters; ACLED). 2026 events are not yet coded by UCDP, so this classification is our assessment.'),
       minor_wars: field('None additional in 2022–2026 (Uppsala Conflict Data Program 2026).'),
     },
     budget: {
