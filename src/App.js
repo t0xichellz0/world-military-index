@@ -34,7 +34,7 @@ export default function App() {
   const goHome = () => { window.location.hash = '#/'; };
 
   return (
-    <div style={{ background: '#ffffff', minHeight: '100vh', color: '#1a1a1a', fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", display: 'flex', flexDirection: 'column' }}>
+    <div style={{ background: '#ffffff', minHeight: '100vh', color: '#1a1a1a', fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", display: 'flex', flexDirection: 'column' }}>
       <Navbar page={route.page} setPage={setPage} />
       <div style={{ flex: 1 }}>
         <div className="wmi-page" key={route.page + '|' + (route.country || '')}>
