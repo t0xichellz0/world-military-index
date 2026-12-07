@@ -89,7 +89,7 @@ export default function CountryProfile({ country, rank, onBack }) {
 
   return (
     <FadeIn>
-      <div style={{ padding: '40px 24px', maxWidth: 880, margin: '0 auto', fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif" }}>
+      <div style={{ padding: '40px 24px', maxWidth: 880, margin: '0 auto', fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif" }}>
 
         <button onClick={onBack} style={{
           background: 'none', border: '1px solid #1a1a1a', color: '#1a1a1a',
@@ -121,18 +121,18 @@ export default function CountryProfile({ country, rank, onBack }) {
                     style={{ width: 48, height: 'auto', border: '1px solid #cfcfcf' }}
                   />
                 )}
-                <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 38, fontWeight: 600, color: '#1a1a1a', letterSpacing: -0.4 }}>
+                <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 38, fontWeight: 600, color: '#1a1a1a', letterSpacing: -0.4 }}>
                   {country.Country}
                 </div>
               </div>
               {profile && (
-                <div style={{ fontSize: 16.5, color: '#333', marginTop: 18, maxWidth: 560, lineHeight: 1.75 }}>
+                <div style={{ fontSize: 16, color: '#333', marginTop: 18, maxWidth: 560, lineHeight: 1.75 }}>
                   {safeText(profile.overview)}
                 </div>
               )}
             </div>
             <div style={{ textAlign: 'right', flexShrink: 0 }}>
-              <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 60, fontWeight: 600, color: '#1a1a1a', lineHeight: 1 }}>
+              <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 60, fontWeight: 600, color: '#1a1a1a', lineHeight: 1 }}>
                 {total}
               </div>
               <div style={{ fontSize: 10.5, color: '#888', marginTop: 6, letterSpacing: 1 }}>OUT OF 100</div>
@@ -142,7 +142,7 @@ export default function CountryProfile({ country, rank, onBack }) {
 
         {!profile && (
           <div style={{ background: '#fafafa', borderTop: '2px solid #1a1a1a', padding: '60px 24px', textAlign: 'center' }}>
-            <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 18, color: '#1a1a1a', marginBottom: 10 }}>Detailed data coming soon</div>
+            <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 18, color: '#1a1a1a', marginBottom: 10 }}>Detailed data coming soon</div>
             <div style={{ fontSize: 13, color: '#666', maxWidth: 400, margin: '0 auto', lineHeight: 1.7 }}>
               Score breakdown is based on live ranking data. Full country summary is being verified against primary sources.
             </div>
@@ -168,8 +168,8 @@ export default function CountryProfile({ country, rank, onBack }) {
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
                         <div>
-                          <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 14.5, fontWeight: 700, color: '#1a1a1a' }}>
-                            {cat.label} {hasExpand && <span style={{ fontSize: 11, color: '#999', fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif" }}>{isOpen ? '▲' : '▼ expand'}</span>}
+                          <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 14.5, fontWeight: 700, color: '#1a1a1a' }}>
+                            {cat.label} {hasExpand && <span style={{ fontSize: 11, color: '#999', fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif" }}>{isOpen ? '▲' : '▼ expand'}</span>}
                           </div>
                           <div style={{ fontSize: 14, color: '#666', marginTop: 4 }}>{cat.desc}</div>
                         </div>

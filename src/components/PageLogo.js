@@ -17,7 +17,7 @@ export default function PageLogo() {
           src="/wmi-logo.png"
           alt="World Military Index"
           draggable="false"
-          style={{ height: 190, width: 'auto', maxWidth: '100%', transition: 'opacity 0.2s ease' }}
+          style={{ height: 300, width: 'auto', maxWidth: '100%', transition: 'opacity 0.2s ease' }}
           onMouseEnter={e => { e.currentTarget.style.opacity = 0.7; }}
           onMouseLeave={e => { e.currentTarget.style.opacity = 1; }}
         />

@@ -26,7 +26,7 @@ const CATEGORIES = [
 
 export default function Methodology() {
   return (
-    <div style={{ padding: '32px 24px', maxWidth: 880, margin: '0 auto', fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif" }}>
+    <div style={{ padding: '32px 24px', maxWidth: 880, margin: '0 auto', fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif" }}>
 
       <PageLogo />
 
@@ -36,13 +36,13 @@ export default function Methodology() {
         <div style={{ fontSize: 12, letterSpacing: 2.5, color: '#1a1a1a', fontWeight: 700, marginBottom: 14, textTransform: 'uppercase' }}>
           Overview
         </div>
-        <div style={{ fontSize: 16.5, color: '#2a2a2a', lineHeight: 1.8 }}>
+        <div style={{ fontSize: 16, color: '#2a2a2a', lineHeight: 1.8 }}>
           The World Military Index ranks the top military powers based on measurable criteria where possible. The priority is to use objective, verifiable data to avoid subjectivity. The index uses data on military personnel, conventional arms, nuclear arsenals, recent combat experience, defence budgets, and societal willingness to fight.
         </div>
-        <div style={{ fontSize: 16.5, color: '#2a2a2a', lineHeight: 1.8, marginTop: 12 }}>
+        <div style={{ fontSize: 16, color: '#2a2a2a', lineHeight: 1.8, marginTop: 12 }}>
           The highest-ranked country in each category receives the maximum points. All others receive points relative to the highest value.
         </div>
-        <div style={{ fontSize: 16.5, color: '#2a2a2a', lineHeight: 1.8, marginTop: 12 }}>
+        <div style={{ fontSize: 16, color: '#2a2a2a', lineHeight: 1.8, marginTop: 12 }}>
           Data come from reputable, neutral scientific institutions and initiatives such as the International Institute for Strategic Studies (IISS), IISS Military Balance and Stockholm International Peace Research Institute (SIPRI). Assessed based on the latest data from the European Values Study (EVS), where possible, and other data where no data is available from these sources. At least two sources are used per data point where possible, since governments may overreport or underreport numbers.
         </div>
       </div>
@@ -54,7 +54,7 @@ export default function Methodology() {
             padding: '16px 2px 4px'
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 }}>
-              <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 18, fontWeight: 600, color: '#1a1a1a' }}>{cat.title}</div>
+              <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 18, fontWeight: 600, color: '#1a1a1a' }}>{cat.title}</div>
               <div style={{
                 fontSize: 13, color: '#1a1a1a', fontWeight: 600,
                 letterSpacing: 1, flexShrink: 0, marginLeft: 8

@@ -6,7 +6,7 @@ export default function Footer() {
       borderTop: '1px solid #d0d0d0',
       marginTop: 40,
       padding: '32px 40px',
-      fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif"
+      fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif"
     }}>
       <div style={{
         maxWidth: 920,
@@ -21,7 +21,7 @@ export default function Footer() {
           style={{ height: 60, width: 'auto', flexShrink: 0 }}
         />
         <div style={{ flex: 1 }}>
-          <div style={{ fontFamily: "'Source Serif 4', Georgia, 'Times New Roman', serif", fontSize: 15, fontWeight: 700, color: '#1a1a1a', marginBottom: 8 }}>
+          <div style={{ fontFamily: "'Open Sans', 'Helvetica Neue', Arial, sans-serif", fontSize: 15, fontWeight: 700, color: '#1a1a1a', marginBottom: 8 }}>
             Center for Geopolitical Studies Riga
           </div>
           <div style={{ fontSize: 14, color: '#555', lineHeight: 1.7, maxWidth: 600, marginBottom: 14 }}>
