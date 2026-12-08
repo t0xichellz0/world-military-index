@@ -30,7 +30,7 @@ export const PROFILES = {
   },
 
   'Russia': {
-    overview: 'Russia fields the world\'s largest nuclear warhead stockpile and a wartime-expanded military, its equipment base heavily depleted and reconstituted through the war in Ukraine.',
+    overview: 'Russia fields one of the world\'s two largest nuclear arsenals and a wartime-expanded military, its equipment base heavily depleted and reconstituted through the war in Ukraine.',
     manpower: {
       active_personnel: field('1,264,000 (IISS Military Balance 2026)'),
       conscription: field('Yes - 12-month conscription for men aged 18–30'),
@@ -130,7 +130,7 @@ export const PROFILES = {
   },
 
   'India': {
-    overview: 'India fields the world\'s second-largest active military and a growing nuclear arsenal, with defence spending among the top five globally and an increasingly indigenous procurement base.',
+    overview: 'India fields the world\'s second-largest active military and a growing nuclear arsenal, with one of the six largest defence budgets globally and an increasingly indigenous procurement base.',
     manpower: {
       active_personnel: field('1,500,700 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -155,7 +155,7 @@ export const PROFILES = {
   },
 
    'United Kingdom': {
-    overview: 'The United Kingdom maintains a nuclear-armed, NATO-integrated military centred on its Continuous At-Sea Deterrent, with defence spending rising toward 2.5% of GDP.',
+    overview: 'The United Kingdom maintains a nuclear-armed, NATO-integrated military centred on its Continuous At-Sea Deterrent, with defence spending of about 2.3% of GDP and rising.',
     manpower: {
       active_personnel: field('141,350 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -180,7 +180,7 @@ export const PROFILES = {
   },
 
   'France': {
-    overview: 'France fields an independent nuclear triad and the most complete sovereign defence industrial base in Europe, spanning nuclear propulsion, carriers, and strategic missiles.',
+    overview: 'France fields an independent nuclear deterrent delivered by submarines and aircraft, and the most complete sovereign defence industrial base in Europe, spanning nuclear propulsion, carriers, and strategic missiles.',
     manpower: {
       active_personnel: field('203,900 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -280,7 +280,7 @@ export const PROFILES = {
   },
 
   'Turkiye': {
-    overview: 'Turkiye fields NATO\'s second-largest standing army and a rapidly expanding domestic defence industry, including the world\'s first purpose-built drone carrier.',
+    overview: 'Turkiye fields NATO\'s second-largest standing army and a rapidly expanding domestic defence industry, including the amphibious assault ship TCG Anadolu, adapted for drone operations.',
     manpower: {
       active_personnel: field('355,200 (IISS Military Balance 2026)'),
       conscription: field('Yes - mandatory service, ~6-12 months'),
@@ -330,7 +330,7 @@ export const PROFILES = {
   },
 
   'North Korea': {
-    overview: 'North Korea fields one of the world\'s largest standing militaries by personnel and a confirmed nuclear arsenal, though its economic and technological base severely limits modern equipment quality.',
+    overview: 'North Korea fields one of the world\'s largest standing militaries by personnel and an advancing nuclear weapons capability, though its economic and technological base severely limits modern equipment quality.',
     manpower: {
       active_personnel: field('1,280,000 (IISS Military Balance 2026)'),
       conscription: field('Yes - mandatory service, several years'),
@@ -355,7 +355,7 @@ export const PROFILES = {
   },
 
   'Italy': {
-    overview: 'Italy fields a balanced NATO-integrated military with two aircraft carriers and deep involvement in Mediterranean and European defence programmes, though it hosts rather than owns nuclear weapons.',
+    overview: 'Italy fields a balanced NATO-integrated military with an aircraft carrier, an F-35B-capable assault ship and deep involvement in Mediterranean and European defence programmes, though it hosts rather than owns nuclear weapons.',
     manpower: {
       active_personnel: field('160,400 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -680,7 +680,7 @@ export const PROFILES = {
   },
 
   'Algeria': {
-    overview: 'Algeria fields the Maghreb region\'s largest defence budget and military, built primarily around Russian-supplied equipment, amid an ongoing regional rivalry with Morocco.',
+    overview: 'Algeria fields the Maghreb region\'s largest defence budget, built primarily around Russian-supplied equipment, amid an ongoing regional rivalry with Morocco.',
     manpower: {
       active_personnel: field('139,000 (IISS Military Balance 2026)'),
       conscription: field('Yes - mandatory service'),
@@ -705,7 +705,7 @@ export const PROFILES = {
   },
 
   'Canada': {
-    overview: 'Canada fields a modest professional military deeply integrated with US and NATO command structures, with defence spending well below the NATO 2% GDP target.',
+    overview: 'Canada fields a modest professional military deeply integrated with US and NATO command structures, with defence spending close to the NATO 2% of GDP target.',
     manpower: {
       active_personnel: field('63,300 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
