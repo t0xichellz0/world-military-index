@@ -36,7 +36,7 @@ const COUNTRY_CODES = {
 
 const SCORE_CATEGORIES = [
   { key: 'Personnel', label: 'Military Personnel', max: 20, desc: 'Measure based on active military personnel and conscription.' },
-  { key: 'Arms', label: 'Conventional Arms', max: 20, desc: 'Measure based on the number of main battle tanks, fighter jets, military vessels, and drone power.' },
+  { key: 'Arms', label: 'Conventional Arms', max: 25, desc: 'Measure based on the number of main battle tanks, fighter jets, military vessels, and drone power.' },
   { key: 'Nuclear', label: 'Nuclear Arsenal', max: 15, desc: 'Measure based on the existence of a nuclear arsenal and nuclear delivery systems.' },
   { key: 'Combat', label: 'Recent Combat Experience', max: 15, desc: 'Measure based on combat experience during the past five years.' },
   { key: 'Willingness', label: 'Societal Willingness to Fight', max: 10, desc: 'Measure based on the perceived societal willingness to fight for the country.' },
