@@ -55,7 +55,7 @@ export const PROFILES = {
   },
 
   'China': {
-    overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernization, with defence spending the second-highest globally.',
+    overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernisation, with defence spending the second-highest globally.',
     manpower: {
       active_personnel: field('2,035,000 (IISS Military Balance 2026)'),
       conscription: field('Nominally yes (constitutional obligation), in practice overwhelmingly volunteer force'),
@@ -205,7 +205,7 @@ export const PROFILES = {
   },
 
   'Germany': {
-    overview: 'Germany fields the heaviest armored force in Western Europe and the region\'s largest defence budget, but does not possess nuclear weapons of its own.',
+    overview: 'Germany fields the heaviest armoured force in Western Europe and the region\'s largest defence budget, but does not possess nuclear weapons of its own.',
     manpower: {
       active_personnel: field('185,350 (IISS Military Balance 2026)'),
       conscription: field('No - voluntary service model with mandatory suitability questionnaire since Jan 2026'),
@@ -305,7 +305,7 @@ export const PROFILES = {
   },
 
    'Pakistan': {
-    overview: 'Pakistan fields the world\'s 9th-ranked military with a confirmed nuclear arsenal and among the highest societal willingness to fight recorded globally.',
+    overview: 'Pakistan fields a large conventional force backed by a confirmed nuclear arsenal and among the highest societal willingness to fight recorded globally.',
     manpower: {
       active_personnel: field('660,000 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -347,7 +347,7 @@ export const PROFILES = {
       minor_wars: field('Troop deployment in support of Russia\'s war against Ukraine (since October 2024; combat in Russia\'s Kursk Oblast, confirmed by Russia and North Korea in April 2025). Scored as a supporting party, not a primary party.'),
     },
     budget: {
-      annual_usd: field('Estimate only - North Korea does not publish official defence spending figures.'),
+      annual_usd: field('Roughly $4 billion (estimate used in this index; North Korea does not publish official defence spending figures, so treat as indicative).'),
     },
     willingness: {
       note: field('50% (placeholder, V-Dem closed autocracy default; no independent survey data exists for North Korea).'),
@@ -355,7 +355,7 @@ export const PROFILES = {
   },
 
   'Italy': {
-    overview: 'Italy fields a balanced NATO-integrated military with two aircraft carriers and deep involvement in Mediterranean and European defence programs, though it hosts rather than owns nuclear weapons.',
+    overview: 'Italy fields a balanced NATO-integrated military with two aircraft carriers and deep involvement in Mediterranean and European defence programmes, though it hosts rather than owns nuclear weapons.',
     manpower: {
       active_personnel: field('160,400 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -380,7 +380,7 @@ export const PROFILES = {
   },
 
   'Brazil': {
-    overview: 'Brazil fields Latin America\'s largest military, with a growing indigenous defence industry centred on the ongoing PROSUB nuclear submarine program.',
+    overview: 'Brazil fields Latin America\'s largest military, with a growing indigenous defence industry centred on the ongoing PROSUB nuclear submarine programme.',
     manpower: {
       active_personnel: field('374,500 (IISS Military Balance 2026)'),
       conscription: field('Yes - nominal conscription, largely voluntary in practice'),
@@ -480,7 +480,7 @@ export const PROFILES = {
   },
 
   'Spain': {
-    overview: 'Spain fields a NATO-integrated force built around amphibious and carrier aviation capability, with deep involvement in European frigate and submarine programs.',
+    overview: 'Spain fields a NATO-integrated force built around amphibious and carrier aviation capability, with deep involvement in European frigate and submarine programmes.',
     manpower: {
       active_personnel: field('122,000 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -505,7 +505,7 @@ export const PROFILES = {
   },
 
   'Egypt': {
-    overview: 'Egypt fields the largest navy and one of the largest air forces in the Middle East and North Africa, anchored by control of the strategic Suez Canal corridor.',
+    overview: 'Egypt fields the largest navy in Africa and one of the largest air forces in the Middle East and North Africa, anchored by control of the strategic Suez Canal corridor.',
     manpower: {
       active_personnel: field('438,500 (IISS Military Balance 2026)'),
       conscription: field('Yes - mandatory service, 1-3 years depending on education'),
@@ -555,7 +555,7 @@ export const PROFILES = {
   },
 
     'Poland': {
-    overview: 'Poland fields NATO\'s third-largest active military and the highest defence spending as a share of GDP among all NATO members, in the midst of a major rearmament program.',
+    overview: 'Poland fields one of NATO\'s largest active militaries and the highest defence spending as a share of GDP among all NATO members, in the midst of a major rearmament programme.',
     manpower: {
       active_personnel: field('173,400 (IISS Military Balance 2026)'),
       conscription: field('No - all-volunteer force'),
@@ -630,7 +630,7 @@ export const PROFILES = {
   },
 
     'Thailand': {
-    overview: 'Thailand fields Southeast Asia\'s largest navy by vessel count, including a rare aircraft carrier, anchoring a "major non-NATO ally" defence relationship with the United States.',
+    overview: 'Thailand fields a regional navy built around a rare aircraft carrier, anchoring a "major non-NATO ally" defence relationship with the United States.',
     manpower: {
       active_personnel: field('360,850 (IISS Military Balance 2026)'),
       conscription: field('Yes - conscription in effect'),

@@ -17,10 +17,10 @@ const DRONE_SCALE = [
 
 const CATEGORIES = [
   { title: 'Military Personnel', weight: '20%', desc: 'The starting point is the number of active military personnel (this excludes voluntary organizations and reserve forces). Countries with the numerically largest armed forces are further analyzed and ranked. Assessment is scored out of 17 points based on active personnel count relative to the highest-ranked country, plus 3 points if the country has a conscription system - conscription indicates greater reserve mobilization capability.' },
-  { title: 'Conventional Arms', weight: '20%', desc: 'Includes the number of main battle tanks, fighter jets, and total military vessels. Vessels are counted from the IISS Military Balance: submarines, principal surface combatants, corvettes, mine warfare vessels, and principal amphibious and landing ships. Other patrol boats and fast craft, landing craft, logistics and support ships, and coast guard and other paramilitary vessels are not counted. Only equipment in service is counted; equipment in store is excluded. China has the highest count and sets the maximum. While this approach omits many other categories of military equipment, these are selected as the most representative of the land, sea, and air domains. Note: while both MiG-21 and F-22 are fighter jets, and both T-55 and Merkava 4 are tanks - their capabilities are hardly comparable.' },
+  { title: 'Conventional Arms', weight: '20%', desc: 'Includes the number of main battle tanks, fighter jets, and total military vessels. Vessels are counted from the IISS Military Balance: submarines, principal surface combatants, corvettes, mine warfare vessels, and principal amphibious and landing ships. Other patrol boats and fast craft, landing craft, logistics and support ships, and coast guard and other paramilitary vessels are not counted. Only equipment in service is counted; equipment in store is excluded. China has the highest count and sets the maximum. While this approach omits many other categories of military equipment, these are selected as the most representative of the land, sea, and air domains.' },
   { title: 'Nuclear Arsenal', weight: '15%', desc: 'Assesses whether the country has a nuclear arsenal and if it possesses a nuclear triad. While nuclear weapons are primarily meant for deterrence, their existence is a notable factor in measuring military power. A nuclear arsenal accounts for 10 points, while a nuclear triad accounts for 5 points. Only confirmed, operational capabilities are counted; systems that are in development, in testing, or merely declared do not qualify. A triad requires operational land-based, sea-based and air-delivered legs.' },
   { title: 'Recent Combat Experience', weight: '15%', desc: 'Assesses whether the country has engaged in a major or minor war over the past five years. Definitions based on the Uppsala Conflict Data Program (UCDP) methodology. Engagement in a major war results in 15 points; engagement in only a minor war results in 5 points. Countries with no qualifying conflict receive 0. The period assessed is 2022–2026. A country that is a primary party to a conflict is scored on the intensity of that conflict; a country that only sends supporting troops to the war of another party receives the minor-war score.' },
-  { title: 'Defence Budget', weight: '15%', desc: 'The national defence budget is assessed in absolute USD terms. This helps determine not only the resources devoted to the armed forces but also corroborates the level of modernity and size of the armed forces. The highest-ranked country in each category receives the maximum points. All others receive points relative to the highest value.' },
+  { title: 'Defence Budget', weight: '15%', desc: 'The national defence budget is assessed in absolute USD terms. This helps determine not only the resources devoted to the armed forces but also corroborates the level of modernity and size of the armed forces.' },
   { title: 'Societal Willingness to Fight', weight: '10%', desc: 'This factor helps explain the readiness of society - and the armed forces as an integral part of it - to fight for their country. Based on survey data from the Center for Geopolitical Studies Riga, the European Values Study, the World Values Survey and WIN/Gallup International. Where no survey data exists (North Korea, Thailand, Algeria, Singapore), a placeholder is set by V-Dem regime type: 50% for closed or electoral autocracies and 30% for electoral or liberal democracies. All four are currently classed as autocracies by V-Dem (2026 report), so each uses 50% until reliable data is available.' },
 ];
 
@@ -67,18 +67,12 @@ export default function Methodology() {
 
       <div style={{
         background: '#ffffff', borderTop: '2px solid #1a1a1a',
-        padding: '20px 2px 0'
+        padding: '20px 2px 0', marginBottom: 40
       }}>
         <div style={{ fontSize: 12, letterSpacing: 2.5, color: '#1a1a1a', fontWeight: 700, marginBottom: 14, textTransform: 'uppercase' }}>
-          Caveats
+          Conventional Arms: Drone Score
         </div>
-        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8 }}>
-          Comparing military powers is notoriously difficult. Smaller but better-trained and equipped armies using advanced strategies and tactics can defeat larger armies. Over the past decades, Israel has been the most notable example of defeating much larger armies of neighbouring states. On the other hand, much larger, technologically advanced armies have struggled to defeat inferior adversaries - the United States was unable to subdue Afghanistan or Iraq.
-        </div>
-        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 10 }}>
-          Most armies are designed for specific geographical areas and prepared to fight particular adversaries. For example, North Korea's armed forces are organized to fight South Korea and would not be able to project conventional power far from their borders. Not only the number but the type of military equipment matters - while both MiG-21 and F-22 are fighter jets, and both T-55 and Merkava 4 are tanks, their capabilities are hardly comparable.
-        </div>
-        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 10 }}>
+        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 0 }}>
           Although there is no credible method or index to measure drone power, drones cannot be ignored when assessing military power. Therefore, we offer our assessment of each country's drone capacities as part of the conventional arms category. Each country receives a drone score from 0 to 10, which is divided by two and contributes up to 5 of the 20 conventional arms points (the same weight as tanks, fighter jets and vessels). The scale is shown below.
         </div>
         <div style={{ marginTop: 14, overflowX: 'auto' }}>
@@ -101,11 +95,26 @@ export default function Methodology() {
             </tbody>
           </table>
         </div>
+      </div>
+
+      <div style={{
+        background: '#ffffff', borderTop: '2px solid #1a1a1a',
+        padding: '20px 2px 0'
+      }}>
+        <div style={{ fontSize: 12, letterSpacing: 2.5, color: '#1a1a1a', fontWeight: 700, marginBottom: 14, textTransform: 'uppercase' }}>
+          Caveats
+        </div>
+        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8 }}>
+          Comparing military powers is notoriously difficult. Smaller but better-trained and equipped armies using advanced strategies and tactics can defeat larger armies. Over the past decades, Israel has been the most notable example of defeating much larger armies of neighbouring states. On the other hand, much larger, technologically advanced armies have struggled to defeat inferior adversaries - the United States was unable to subdue Afghanistan or Iraq.
+        </div>
+        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 10 }}>
+          Most armies are designed for specific geographical areas and prepared to fight particular adversaries. For example, North Korea's armed forces are organised to fight South Korea and would not be able to project conventional power far from their borders. Not only the number but the type of military equipment matters - while both MiG-21 and F-22 are fighter jets, and both T-55 and Merkava 4 are tanks, their capabilities are hardly comparable.
+        </div>
         <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 10 }}>
           Other aspects - such as military training, command and control, intelligence and counterintelligence, reconnaissance, logistics, civilian-military cooperation, and alliances - all matter and can be decisive in minor and major wars, but are difficult to quantify.
         </div>
         <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 10, fontStyle: 'italic' }}>
-          Ultimately, you only really know your military's worth after a war is over.
+          Ultimately, one only truly knows a country's military worth after a war ends.
         </div>
       </div>
 
