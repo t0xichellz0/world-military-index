@@ -347,7 +347,7 @@ export const PROFILES = {
       minor_wars: field('Troop deployment in support of Russia\'s war against Ukraine (since October 2024; combat in Russia\'s Kursk Oblast, confirmed by Russia and North Korea in April 2025). Scored as a supporting party, not a primary party.'),
     },
     budget: {
-      annual_usd: field('No official or IISS figure exists (IISS Military Balance 2026: definitive defence economic data not available). Roughly $4 billion is our own estimate.'),
+      annual_usd: field('No official or IISS figure exists (IISS Military Balance 2026: definitive defence economic data not available). Roughly $4 billion at market exchange rates is our own estimate, comparable with the other countries. South Korean (KIDA) and US estimates on a purchasing-power basis are higher, roughly $8-11 billion.'),
     },
     willingness: {
       note: field('50% (placeholder, V-Dem closed autocracy default; no independent survey data exists for North Korea).'),
