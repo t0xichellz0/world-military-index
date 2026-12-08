@@ -1,10 +1,10 @@
 import React from 'react';
 
-export default function PageLogo() {
+export default function PageLogo({ children }) {
   return (
     <div style={{
-      display: 'flex', justifyContent: 'center',
-      marginBottom: 36, paddingBottom: 26,
+      display: 'flex', flexDirection: 'column', alignItems: 'center',
+      marginBottom: 32, paddingBottom: 28,
       borderBottom: '1px solid #1a1a1a'
     }}>
       <a
@@ -17,11 +17,12 @@ export default function PageLogo() {
           src="/wmi-logo.png"
           alt="World Military Index"
           draggable="false"
-          style={{ height: 300, width: 'auto', maxWidth: '100%', transition: 'opacity 0.2s ease' }}
+          style={{ width: 'min(400px, 82vw)', height: 'auto', transition: 'opacity 0.2s ease' }}
           onMouseEnter={e => { e.currentTarget.style.opacity = 0.7; }}
           onMouseLeave={e => { e.currentTarget.style.opacity = 1; }}
         />
       </a>
+      {children}
     </div>
   );
 }
