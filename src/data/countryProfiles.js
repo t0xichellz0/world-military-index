@@ -58,7 +58,7 @@ export const PROFILES = {
     overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernisation, with defence spending the second-highest globally.',
     manpower: {
       active_personnel: field('2,035,000 (IISS Military Balance 2026)'),
-      conscription: field('Nominally yes (constitutional obligation), in practice overwhelmingly volunteer force'),
+      conscription: field('Yes - Military Service Law, twice-yearly call-up with provincial quotas; most recruits are volunteers, with conscripts estimated at about a third of the PLA (IAI)'),
     },
     land: { tanks: field('4,700 (IISS 2026)') },
     airpower: { fighters: field('1,912 (IISS 2026)') },
@@ -80,7 +80,7 @@ export const PROFILES = {
   },
 
   'Israel': {
-    overview: 'Israel fields a highly advanced, combat-experienced military with an undeclared nuclear capability and one of the world\'s most battle-tested air defence systems.',
+    overview: 'Israel fields a highly advanced, combat-experienced military with an undeclared but independently documented nuclear arsenal (SIPRI Yearbook) and one of the world\'s most battle-tested air defence systems.',
     manpower: {
       active_personnel: field('169,500 (IISS Military Balance 2026)'),
       conscription: field('Yes - mandatory service, ~32 months men / ~24 months women'),
@@ -347,7 +347,7 @@ export const PROFILES = {
       minor_wars: field('Troop deployment in support of Russia\'s war against Ukraine (since October 2024; combat in Russia\'s Kursk Oblast, confirmed by Russia and North Korea in April 2025). Scored as a supporting party, not a primary party.'),
     },
     budget: {
-      annual_usd: field('Roughly $4 billion (estimate used in this index; North Korea does not publish official defence spending figures, so treat as indicative).'),
+      annual_usd: field('Roughly $4 billion (outside estimate used in this index; North Korea does not publish official defence spending figures, and published estimates vary widely, roughly $3-6 billion).'),
     },
     willingness: {
       note: field('50% (placeholder, V-Dem closed autocracy default; no independent survey data exists for North Korea).'),
@@ -383,7 +383,7 @@ export const PROFILES = {
     overview: 'Brazil fields Latin America\'s largest military, with a growing indigenous defence industry centred on the ongoing PROSUB nuclear submarine programme.',
     manpower: {
       active_personnel: field('374,500 (IISS Military Balance 2026)'),
-      conscription: field('Yes - nominal conscription, largely voluntary in practice'),
+      conscription: field('Yes - annual mandatory enlistment of men turning 18 (about 1.4 million in 2025); a limited number are then selected for 12-month service'),
     },
     land: { tanks: field('292 (IISS 2026)') },
     airpower: { fighters: field('71 (IISS 2026)') },

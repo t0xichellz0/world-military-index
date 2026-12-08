@@ -35,7 +35,7 @@ const COUNTRY_CODES = {
 
 const CATEGORIES = [
   { key: 'Personnel', label: 'Military Personnel', max: 20 },
-  { key: 'Arms', label: 'Conventional Arms', max: 20 },
+  { key: 'Arms', label: 'Conventional Arms', max: 25 },
   { key: 'Nuclear', label: 'Nuclear Arsenal', max: 15 },
   { key: 'Combat', label: 'Combat Experience', max: 15 },
   { key: 'Willingness', label: 'Willingness to Fight', max: 10 },
