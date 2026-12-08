@@ -12,7 +12,7 @@ export const PROFILES = {
     },
     land: { tanks: field('2,640 (IISS 2026)') },
     airpower: { fighters: field('2,865 (IISS 2026)') },
-    naval: { total_assets: field('229 (IISS Military Balance 2026)') },
+    naval: { total_assets: field('221 (IISS Military Balance 2026)') },
     nuclear: {
       has_nuclear: field(true),
       has_triad: field(true),
