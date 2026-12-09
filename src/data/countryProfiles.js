@@ -375,7 +375,7 @@ export const PROFILES = {
       annual_usd: field('$40.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('20% (WIN/Gallup International)'),
+      note: field('25% (Center for Geopolitical Studies Riga/Riga Stradiņš University 2026)', 'https://www.geopolitics.center/outputs/willingness-to-fight-across-nato'),
     },
   },
 
@@ -500,7 +500,7 @@ export const PROFILES = {
       annual_usd: field('$28.9 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('21% (WIN/Gallup International 2015)'),
+      note: field('34% (Center for Geopolitical Studies Riga/Riga Stradiņš University 2026)', 'https://www.geopolitics.center/outputs/willingness-to-fight-across-nato'),
     },
   },
 
@@ -575,7 +575,7 @@ export const PROFILES = {
       annual_usd: field('$33.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('47% (WIN/Gallup International 2015)'),
+      note: field('49% (Center for Geopolitical Studies Riga/Riga Stradiņš University 2026)', 'https://www.geopolitics.center/outputs/willingness-to-fight-across-nato'),
     },
   },
 
@@ -725,7 +725,7 @@ export const PROFILES = {
       annual_usd: field('$31.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('34% (Gallup International 2023)'),
+      note: field('39% (Center for Geopolitical Studies Riga/Riga Stradiņš University 2026)', 'https://www.geopolitics.center/outputs/willingness-to-fight-across-nato'),
     },
   },
 
