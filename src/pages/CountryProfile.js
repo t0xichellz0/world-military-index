@@ -62,23 +62,30 @@ function FadeIn({ children }) {
   );
 }
 
-const IISS_CITE = '(IISS Military Balance 2026)';
-const IISS_URL = 'https://www.iiss.org/publications/the-military-balance/';
+const SOURCE_LINKS = [
+  ['(IISS Military Balance 2026', 'https://www.iiss.org/publications/the-military-balance/'],
+  ['(Uppsala Conflict Data Program', 'https://ucdp.uu.se/'],
+  ['(World Values Survey', 'https://www.worldvaluessurvey.org/'],
+  ['(WIN/Gallup International', 'https://www.gallup-international.com/'],
+  ['(Gallup International', 'https://www.gallup-international.com/'],
+  ['(SIPRI Yearbook', 'https://www.sipri.org/yearbook'],
+  ['(Istituto Affari Internazionali', 'https://www.iai.it/sites/default/files/iaip2604.pdf'],
+];
 
 const linkStyle = { color: 'inherit', textDecoration: 'underline', textUnderlineOffset: 3, textDecorationThickness: 1 };
 
 function renderValue(value) {
   const val = safeText(value);
-  const url = value && typeof value === 'object' ? value.url : null;
-  if (url) {
-    const m = val.match(/^(.*?)(\([^()]*\))(.*)$/);
-    if (m) return (<>{m[1]}<a href={url} target="_blank" rel="noopener noreferrer" style={linkStyle}>{m[2]}</a>{m[3]}</>);
-  }
-  if (val.includes(IISS_CITE)) {
-    const parts = val.split(IISS_CITE);
-    return (<>{parts.map((t, i) => (<React.Fragment key={i}>{t}{i < parts.length - 1 && <a href={IISS_URL} target="_blank" rel="noopener noreferrer" style={linkStyle}>{IISS_CITE}</a>}</React.Fragment>))}</>);
-  }
-  return val;
+  const fieldUrl = value && typeof value === 'object' ? value.url : null;
+  const parts = val.split(/(\([^()]*\))/);
+  let used = false;
+  return (<>{parts.map((t, i) => {
+    if (!t.startsWith('(')) return <React.Fragment key={i}>{t}</React.Fragment>;
+    let url = null;
+    if (fieldUrl && !used) { url = fieldUrl; used = true; }
+    else { const hit = SOURCE_LINKS.find(([k]) => t.startsWith(k)); if (hit) url = hit[1]; }
+    return url ? <a key={i} href={url} target="_blank" rel="noopener noreferrer" style={linkStyle}>{t}</a> : <React.Fragment key={i}>{t}</React.Fragment>;
+  })}</>);
 }
 
 function droneText(country) {

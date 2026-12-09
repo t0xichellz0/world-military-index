@@ -58,7 +58,7 @@ export const PROFILES = {
     overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernisation, with defence spending the second-highest globally.',
     manpower: {
       active_personnel: field('2,035,000 (IISS Military Balance 2026)'),
-      conscription: field('Yes - Military Service Law, twice-yearly call-up with provincial quotas; most recruits are volunteers, with conscripts estimated at about a third of the PLA (IAI)'),
+      conscription: field('Yes - Military Service Law, twice-yearly call-up with provincial quotas; most recruits are volunteers, with conscripts estimated at about a third of the PLA (Istituto Affari Internazionali 2026)'),
     },
     land: { tanks: field('4,700 (IISS Military Balance 2026)') },
     airpower: { fighters: field('1,912 (IISS Military Balance 2026)') },
@@ -150,7 +150,7 @@ export const PROFILES = {
       annual_usd: field('$78.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('76% (Gallup International, 2023–2024 wave)'),
+      note: field('76% (Gallup International 2023–2024)'),
     },
   },
 
@@ -169,7 +169,7 @@ export const PROFILES = {
     },
     combat: {
       major_wars: field('None in 2022–2026 (Uppsala Conflict Data Program 2026)'),
-      minor_wars: field('Joint air strikes with the US on Houthi targets in Yemen (2024–2025) and RAF air-defence patrols protecting Saudi Arabia from Houthi attacks (2026) (UK MoD; Uppsala Conflict Data Program 2026)'),
+      minor_wars: field('Joint air strikes with the US on Houthi targets in Yemen (2024–2025) and RAF air-defence patrols protecting Saudi Arabia from Houthi attacks (2026) (Uppsala Conflict Data Program 2026; UK Ministry of Defence)'),
     },
     budget: {
       annual_usd: field('$94.3 billion, 2025 (IISS Military Balance 2026)'),
@@ -194,7 +194,7 @@ export const PROFILES = {
     },
     combat: {
       major_wars: field('None in 2022–2026 (Uppsala Conflict Data Program 2026)'),
-      minor_wars: field('Air-defence and naval operations during the 2026 Iran war, including interception of Iranian drones and missiles (French MoD, press reporting 2026)'),
+      minor_wars: field('Air-defence and naval operations during the 2026 Iran war, including interception of Iranian drones and missiles (French Ministry of Armed Forces; press reporting 2026)'),
     },
     budget: {
       annual_usd: field('$70.0 billion, 2025 (IISS Military Balance 2026)'),
@@ -275,7 +275,7 @@ export const PROFILES = {
       annual_usd: field('$43.8 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('42% (Gallup, 2025)'),
+      note: field('42% (Gallup 2025)'),
     },
   },
 
@@ -318,7 +318,7 @@ export const PROFILES = {
       has_triad: field(false),
     },
     combat: {
-      major_wars: field('War-level fighting on the Afghan border and against anti-state insurgents (October 2025–), with 2025 the deadliest year for combat deaths in a decade (UCDP; UN and Pakistani security-monitor reporting 2026)'),
+      major_wars: field('War-level fighting on the Afghan border and against anti-state insurgents (October 2025–), with 2025 the deadliest year for combat deaths in a decade (Uppsala Conflict Data Program 2026; UN and Pakistani security-monitor reporting)'),
       minor_wars: field('India–Pakistan military clash (May 2025) (Uppsala Conflict Data Program 2026)'),
     },
     budget: {
@@ -450,7 +450,7 @@ export const PROFILES = {
       annual_usd: field('$6.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('74% (Gallup International survey)'),
+      note: field('74% (Gallup International)'),
     },
   },
 
@@ -500,7 +500,7 @@ export const PROFILES = {
       annual_usd: field('$28.9 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('21% (WIN/Gallup International, 2015 survey)'),
+      note: field('21% (WIN/Gallup International 2015)'),
     },
   },
 
@@ -525,7 +525,7 @@ export const PROFILES = {
       annual_usd: field('$2.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('83.9% (World Values Survey, Wave 7, 2018)'),
+      note: field('83.9% (World Values Survey 2018)'),
     },
   },
 
@@ -543,7 +543,7 @@ export const PROFILES = {
       has_triad: field(false),
     },
     combat: {
-      major_wars: field('Direct party to the 2026 Iran war: reported Saudi air strikes on Iran (March 2026, not publicly acknowledged) and joint strikes with the US on Iran-backed militias in Iraq (July 2026), after Iranian attacks on Saudi territory. Open fighting with the Houthis in Yemen resumed from July 2026, including Saudi air strikes and Houthi attacks on Saudi Arabia (Reuters; ACLED). 2026 events are not yet coded by UCDP, so this classification is our assessment.'),
+      major_wars: field('Direct party to the 2026 Iran war: reported Saudi air strikes on Iran (March 2026, not publicly acknowledged) and joint strikes with the US on Iran-backed militias in Iraq (July 2026), after Iranian attacks on Saudi territory. Open fighting with the Houthis in Yemen resumed from July 2026, including Saudi air strikes and Houthi attacks on Saudi Arabia (Reuters; Armed Conflict Location & Event Data Project). 2026 events are not yet coded by UCDP, so this classification is our assessment.'),
       minor_wars: field('None additional in 2022–2026 (Uppsala Conflict Data Program 2026)'),
     },
     budget: {
@@ -575,7 +575,7 @@ export const PROFILES = {
       annual_usd: field('$33.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('47% (WIN/Gallup International, 2015 survey)'),
+      note: field('47% (WIN/Gallup International 2015)'),
     },
   },
 
@@ -600,7 +600,7 @@ export const PROFILES = {
       annual_usd: field('$21.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('73% (Institute for National Defense and Security Research, 2025)'),
+      note: field('73% (Institute for National Defense and Security Research 2025)'),
     },
   },
 
@@ -625,7 +625,7 @@ export const PROFILES = {
       annual_usd: field('$8.4 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('89% (WIN/Gallup International, 2015 survey) - among the highest recorded globally.'),
+      note: field('89% (WIN/Gallup International 2015) - among the highest recorded globally.'),
     },
   },
 
@@ -725,7 +725,7 @@ export const PROFILES = {
       annual_usd: field('$31.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('34% (Gallup International, End of Year 2023 Survey)'),
+      note: field('34% (Gallup International 2023)'),
     },
   },
 
