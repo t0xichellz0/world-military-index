@@ -62,13 +62,23 @@ function FadeIn({ children }) {
   );
 }
 
+const IISS_CITE = '(IISS Military Balance 2026)';
+const IISS_URL = 'https://www.iiss.org/publications/the-military-balance/';
+
+const linkStyle = { color: 'inherit', textDecoration: 'underline', textUnderlineOffset: 3, textDecorationThickness: 1 };
+
 function renderValue(value) {
   const val = safeText(value);
   const url = value && typeof value === 'object' ? value.url : null;
-  if (!url) return val;
-  const m = val.match(/^(.*?)(\([^()]*\))(.*)$/);
-  if (!m) return val;
-  return (<>{m[1]}<a href={url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: 3, textDecorationThickness: 1 }}>{m[2]}</a>{m[3]}</>);
+  if (url) {
+    const m = val.match(/^(.*?)(\([^()]*\))(.*)$/);
+    if (m) return (<>{m[1]}<a href={url} target="_blank" rel="noopener noreferrer" style={linkStyle}>{m[2]}</a>{m[3]}</>);
+  }
+  if (val.includes(IISS_CITE)) {
+    const parts = val.split(IISS_CITE);
+    return (<>{parts.map((t, i) => (<React.Fragment key={i}>{t}{i < parts.length - 1 && <a href={IISS_URL} target="_blank" rel="noopener noreferrer" style={linkStyle}>{IISS_CITE}</a>}</React.Fragment>))}</>);
+  }
+  return val;
 }
 
 function droneText(country) {
