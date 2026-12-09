@@ -162,7 +162,7 @@ export default function CountryProfile({ country, rank, onBack }) {
               </div>
               {profile && (
                 <div style={{ fontSize: 16, color: '#333', marginTop: 18, maxWidth: 560, lineHeight: 1.75 }}>
-                  {safeText(profile.overview)}
+                  {renderValue(profile.overview)}
                 </div>
               )}
             </div>
