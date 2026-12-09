@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { PROFILES } from '../data/countryProfiles';
+import { DRONE_SCALE, DRONE_SCORES } from '../data/droneScale';
 
 const COUNTRY_CODES = {
   'United States': 'us',
@@ -61,6 +62,23 @@ function FadeIn({ children }) {
   );
 }
 
+function renderValue(value) {
+  const val = safeText(value);
+  const url = value && typeof value === 'object' ? value.url : null;
+  if (!url) return val;
+  const m = val.match(/^(.*?)(\([^()]*\))(.*)$/);
+  if (!m) return val;
+  return (<>{m[1]}<a href={url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: 3, textDecorationThickness: 1 }}>{m[2]}</a>{m[3]}</>);
+}
+
+function droneText(country) {
+  const s = DRONE_SCORES[country];
+  if (s === undefined) return '';
+  const row = DRONE_SCALE.find(r => r[0] === s);
+  if (!row) return `${s} / 10`;
+  return `${s} / 10 (${row[1]}: ${row[2].charAt(0).toLowerCase()}${row[2].slice(1).replace(/\.$/, '')})`;
+}
+
 function SubRow({ label, value }) {
   const val = safeText(value);
   if (!val) return null;
@@ -71,7 +89,7 @@ function SubRow({ label, value }) {
     }}>
       <div style={{ fontSize: 14, color: '#555', flexShrink: 0, width: 170 }}>{label}</div>
       <div style={{ fontSize: 14.5, color: '#1a1a1a', textAlign: 'right', flex: 1, lineHeight: 1.6 }}>
-        {val}
+        {renderValue(value)}
       </div>
     </div>
   );
@@ -197,6 +215,7 @@ export default function CountryProfile({ country, rank, onBack }) {
                         <SubRow label="Main Battle Tanks" value={profile.land?.tanks} />
                         <SubRow label="Fighter Jets" value={profile.airpower?.fighters} />
                         <SubRow label="Vessels" value={profile.naval?.total_assets} />
+                        <SubRow label="Drones" value={{ value: droneText(country.Country) }} />
                       </div>
                     )}
 

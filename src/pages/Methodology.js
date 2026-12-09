@@ -1,19 +1,6 @@
 import React from 'react';
 import PageLogo from '../components/PageLogo';
-
-const DRONE_SCALE = [
-  [10, 'Very high', 'Mass production and broad, systematic use in intense, large-scale warfare; drones are a central combat instrument.'],
-  [9, 'Exceptionally high', 'Mass domestic production, a diverse arsenal and extensive combat experience; drones are an essential part of military operations.'],
-  [8, 'High', 'Advanced domestic production of combat drones, regular use in combat and/or significant exports.'],
-  [7, 'High', 'Domestic production of combat or strike drones, proven combat effectiveness and/or considerable exports.'],
-  [6, 'Medium-high', 'Considerable drone arsenal, developed operating capability and some combat experience.'],
-  [5, 'Medium', 'Significant arsenal and limited combat experience; partial domestic production or import dependence.'],
-  [4, 'Medium-low', 'Several drone systems, domestic development programmes or significant procurement, but little combat experience.'],
-  [3, 'Limited', 'A few domestic programmes or imported military systems; little or negligible combat experience.'],
-  [2, 'Low', 'Small military drone arsenal, mainly for intelligence and surveillance; practically no combat experience.'],
-  [1, 'Very low', 'Isolated military drones or experimental capabilities without significant operational capacity.'],
-  [0, 'None', 'No identifiable military drone capability.'],
-];
+import { DRONE_SCALE } from '../data/droneScale';
 
 const CATEGORIES = [
   { title: 'Military Personnel', weight: '20%', desc: 'The starting point is the number of active military personnel (this excludes voluntary organizations and reserve forces). Countries with the numerically largest armed forces are further analyzed and ranked. Assessment is scored out of 17 points based on active personnel count relative to the highest-ranked country, plus 3 points if the state actively conducts conscription, meaning an actual call-up takes place, not only a legal provision that is never applied - conscription indicates greater reserve mobilization capability.' },
