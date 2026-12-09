@@ -5,7 +5,7 @@ function field(value, url) {
 export const PROFILES = {
 
   'United States': {
-    overview: 'The United States maintains the largest defence budget in the world and a full nuclear triad, with sustained power projection capability across all domains.',
+    overview: 'The United States maintains the largest defence budget in the world and a full nuclear triad, with sustained power projection capability across all domains. Its forces total about 1.34 million active personnel, 2,865 fighters and 221 naval vessels (IISS Military Balance 2026), and is a party to the 2026 war with Iran. Willingness to fight is the lowest among the nuclear-armed states in the index (37%).',
     manpower: {
       active_personnel: field('1,340,150 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -30,7 +30,7 @@ export const PROFILES = {
   },
 
   'Russia': {
-    overview: 'Russia fields one of the world\'s two largest nuclear arsenals and a wartime-expanded military, its equipment base heavily depleted and reconstituted through the war in Ukraine.',
+    overview: 'Russia fields one of the world\'s two largest nuclear arsenals and a wartime-expanded military, its equipment base heavily depleted and reconstituted through the war in Ukraine. Its forces total about 1.26 million active personnel, 3,630 main battle tanks and 773 fighters, with a 2025 defence budget of about $161 billion (IISS Military Balance 2026). It has been at war with Ukraine since 2022 and is also engaged in Syria and Africa.',
     manpower: {
       active_personnel: field('1,264,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -55,7 +55,7 @@ export const PROFILES = {
   },
 
   'China': {
-    overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernisation, with defence spending the second-highest globally.',
+    overview: 'China operates the world\'s largest navy by hull count and is undergoing rapid nuclear and conventional force modernisation, with defence spending the second-highest globally. It has the largest active force in the index at 2.04 million personnel, with 313 naval vessels and 4,700 main battle tanks, on an official 2025 defence budget of about $251 billion (IISS Military Balance 2026). Its call-up system operates under the Military Service Law, although most recruits are volunteers.',
     manpower: {
       active_personnel: field('2,035,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -80,7 +80,7 @@ export const PROFILES = {
   },
 
   'Israel': {
-    overview: 'Israel fields a highly advanced, combat-experienced military with an undeclared but independently documented nuclear arsenal (SIPRI Yearbook) and one of the world\'s most battle-tested air defence systems.',
+    overview: 'Israel fields a highly advanced, combat-experienced military with an undeclared but independently documented nuclear arsenal (SIPRI Yearbook) and one of the world\'s most battle-tested air defence systems. Its forces total about 169,500 active personnel, 400 main battle tanks and 316 fighters, with a 2025 defence budget of about $39.7 billion (IISS Military Balance 2026). Service is compulsory for both men and women, and the country has been at war in Gaza since 2023.',
     manpower: {
       active_personnel: field('169,500 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -105,7 +105,7 @@ export const PROFILES = {
   },
 
   'Ukraine': {
-    overview: 'Ukraine sustains the highest military spending burden as a share of GDP in the world, fighting a large-scale war while rapidly developing indigenous drone warfare capability.',
+    overview: 'Ukraine sustains the highest military spending burden as a share of GDP in the world, fighting a large-scale war while rapidly developing indigenous drone warfare capability. Its forces total about 677,000 active personnel and 1,323 main battle tanks, with a 2025 defence budget of about $44.4 billion (IISS Military Balance 2026). It has been at war with Russia since 2022, mobilises men under martial law, and shares the top drone score in the index with Russia (10 out of 10).',
     manpower: {
       active_personnel: field('~677,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -130,7 +130,7 @@ export const PROFILES = {
   },
 
   'India': {
-    overview: 'India fields the world\'s second-largest active military and a growing nuclear arsenal, with one of the six largest defence budgets globally and an increasingly indigenous procurement base.',
+    overview: 'India fields the world\'s second-largest active military and a growing nuclear arsenal, with one of the six largest defence budgets globally and an increasingly indigenous procurement base. Its forces total about 1.5 million active personnel, 3,750 main battle tanks and 64 naval vessels, with a 2025 defence budget of about $78.3 billion (IISS Military Balance 2026). It holds a nuclear triad, and had a military clash with Pakistan in May 2025.',
     manpower: {
       active_personnel: field('1,500,700 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -155,7 +155,7 @@ export const PROFILES = {
   },
 
    'United Kingdom': {
-    overview: 'The United Kingdom maintains a nuclear-armed, NATO-integrated military centred on its Continuous At-Sea Deterrent, with defence spending of about 2.3% of GDP and rising.',
+    overview: 'The United Kingdom maintains a nuclear-armed, NATO-integrated military centred on its Continuous At-Sea Deterrent, with defence spending of about 2.3% of GDP and rising. Its forces total about 141,000 active personnel, 213 main battle tanks and 151 fighters, with a 2025 defence budget of about $94.3 billion (IISS Military Balance 2026). Its recent combat has been limited to strikes on Houthi targets in Yemen and air-defence support to Saudi Arabia.',
     manpower: {
       active_personnel: field('141,350 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -180,7 +180,7 @@ export const PROFILES = {
   },
 
   'France': {
-    overview: 'France fields an independent nuclear deterrent delivered by submarines and aircraft, and the most complete sovereign defence industrial base in Europe, spanning nuclear propulsion, carriers, and strategic missiles.',
+    overview: 'France fields an independent nuclear deterrent delivered by submarines and aircraft, and the most complete sovereign defence industrial base in Europe, spanning nuclear propulsion, carriers, and strategic missiles. Its forces total about 204,000 active personnel, 226 fighters and 51 naval vessels, with a 2025 defence budget of about $70.0 billion (IISS Military Balance 2026). It took part in air-defence and naval operations during the 2026 Iran war.',
     manpower: {
       active_personnel: field('203,900 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -205,7 +205,7 @@ export const PROFILES = {
   },
 
   'Germany': {
-    overview: 'Germany fields the heaviest armoured force in Western Europe and the region\'s largest defence budget, but does not possess nuclear weapons of its own.',
+    overview: 'Germany fields the heaviest armoured force in Western Europe and the region\'s largest defence budget, but does not possess nuclear weapons of its own. Its forces total about 185,000 active personnel and 313 main battle tanks, with a 2025 defence budget of about $107 billion (IISS Military Balance 2026). Military service remains voluntary and willingness to fight is low (27%).',
     manpower: {
       active_personnel: field('185,350 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -230,7 +230,7 @@ export const PROFILES = {
   },
 
     'Japan': {
-    overview: 'Japan operates a constitutionally constrained but highly modern self-defence force, non-nuclear, with rising defence spending amid regional tensions with China and North Korea.',
+    overview: 'Japan operates a constitutionally constrained but highly modern self-defence force, non-nuclear, with rising defence spending amid regional tensions with China and North Korea. Its forces total about 247,000 active personnel, 340 fighters and 102 naval vessels, with a 2025 defence budget of about $58.9 billion (IISS Military Balance 2026). Willingness to fight is the lowest in the index (11%).',
     manpower: {
       active_personnel: field('247,150 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -255,7 +255,7 @@ export const PROFILES = {
   },
 
   'South Korea': {
-    overview: 'South Korea fields one of Asia\'s most capable and heavily armed militaries, shaped by the unresolved armistice with North Korea and a rapidly growing indigenous defence industry.',
+    overview: 'South Korea fields one of Asia\'s most capable and heavily armed militaries, shaped by the unresolved armistice with North Korea and a rapidly growing indigenous defence industry. Its forces total about 450,000 active personnel, 2,210 main battle tanks and 426 fighters, with a 2025 defence budget of about $43.8 billion (IISS Military Balance 2026). Military service is mandatory.',
     manpower: {
       active_personnel: field('450,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -280,7 +280,7 @@ export const PROFILES = {
   },
 
   'Turkiye': {
-    overview: 'Turkiye fields NATO\'s second-largest standing army and a rapidly expanding domestic defence industry, including the amphibious assault ship TCG Anadolu, adapted for drone operations.',
+    overview: 'Turkiye fields NATO\'s second-largest standing army and a rapidly expanding domestic defence industry, including the amphibious assault ship TCG Anadolu, adapted for drone operations. Its forces total about 355,000 active personnel, 2,381 main battle tanks and 293 fighters, with a 2025 defence budget of about $21.5 billion (IISS Military Balance 2026). Willingness to fight is the highest of any NATO state surveyed (88%), and military service is mandatory.',
     manpower: {
       active_personnel: field('355,200 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -305,7 +305,7 @@ export const PROFILES = {
   },
 
    'Pakistan': {
-    overview: 'Pakistan fields a large conventional force backed by a confirmed nuclear arsenal and among the highest societal willingness to fight recorded globally.',
+    overview: 'Pakistan fields a large conventional force backed by a confirmed nuclear arsenal and among the highest societal willingness to fight recorded globally. Its forces total about 660,000 active personnel, 2,577 main battle tanks and 375 fighters, with a 2025 defence budget of about $10.0 billion (IISS Military Balance 2026). It has been engaged in war-level fighting on the Afghan border since October 2025.',
     manpower: {
       active_personnel: field('660,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -330,7 +330,7 @@ export const PROFILES = {
   },
 
   'North Korea': {
-    overview: 'North Korea fields one of the world\'s largest standing militaries by personnel and an advancing nuclear weapons capability, though its economic and technological base severely limits modern equipment quality.',
+    overview: 'North Korea fields one of the world\'s largest standing militaries by personnel and an advancing nuclear weapons capability, though its economic and technological base severely limits modern equipment quality. Its forces total about 1.28 million active personnel, 3,500 main battle tanks and 113 naval vessels (IISS Military Balance 2026). It has no official or IISS defence budget figure, no nuclear triad, and has deployed troops in support of Russia in Ukraine since October 2024.',
     manpower: {
       active_personnel: field('1,280,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -355,7 +355,7 @@ export const PROFILES = {
   },
 
   'Italy': {
-    overview: 'Italy fields a balanced NATO-integrated military with an aircraft carrier, an F-35B-capable assault ship and deep involvement in Mediterranean and European defence programmes, though it hosts rather than owns nuclear weapons.',
+    overview: 'Italy fields a balanced NATO-integrated military with an aircraft carrier, an F-35B-capable assault ship and deep involvement in Mediterranean and European defence programmes, though it hosts rather than owns nuclear weapons. Its forces total about 160,000 active personnel, 138 fighters and 35 naval vessels, with a 2025 defence budget of about $40.1 billion (IISS Military Balance 2026). Willingness to fight is tied for the lowest in the NATO survey (25%).',
     manpower: {
       active_personnel: field('160,400 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -380,7 +380,7 @@ export const PROFILES = {
   },
 
   'Brazil': {
-    overview: 'Brazil fields Latin America\'s largest military, with a growing indigenous defence industry centred on the ongoing PROSUB nuclear submarine programme.',
+    overview: 'Brazil fields Latin America\'s largest military, with a growing indigenous defence industry centred on the ongoing PROSUB nuclear submarine programme. Its forces total about 374,500 active personnel, 292 main battle tanks and 71 fighters, with a 2025 defence budget of about $24.3 billion (IISS Military Balance 2026). It has had no armed conflict in the past five years, and enlistment is mandatory for men turning 18.',
     manpower: {
       active_personnel: field('374,500 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -405,7 +405,7 @@ export const PROFILES = {
   },
 
   'Indonesia': {
-    overview: 'Indonesia fields Southeast Asia\'s largest navy by vessel count and maintains a non-aligned defence posture centred on regional maritime security.',
+    overview: 'Indonesia fields Southeast Asia\'s largest navy by vessel count and maintains a non-aligned defence posture centred on regional maritime security. Its forces total about 434,000 active personnel and 67 naval vessels, with a 2025 defence budget of about $15.1 billion (IISS Military Balance 2026). It conducts counter-insurgency operations against Papuan separatists.',
     manpower: {
       active_personnel: field('433,700 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -430,7 +430,7 @@ export const PROFILES = {
   },
 
   'Iran': {
-    overview: 'Iran fought a direct major war against Israel and the United States in 2026, and maintains the largest conventional ground force in the Middle East despite lacking nuclear weapons.',
+    overview: 'Iran fought a direct major war against Israel and the United States in 2026, and maintains the largest conventional ground force in the Middle East despite lacking nuclear weapons. Its forces total about 610,000 active personnel, 1,513 main battle tanks and 201 fighters, with a 2025 defence budget of about $6.1 billion (IISS Military Balance 2026). It has a drone score of 8 out of 10 and conscription is in force.',
     manpower: {
       active_personnel: field('610,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -455,7 +455,7 @@ export const PROFILES = {
   },
 
   'Australia': {
-    overview: 'Australia maintains a modest but highly capable professional military, anchored by the AUKUS nuclear submarine partnership and deep interoperability with US forces.',
+    overview: 'Australia maintains a modest but highly capable professional military, anchored by the AUKUS nuclear submarine partnership and deep interoperability with US forces. Its forces total about 58,900 active personnel, 96 fighters and 21 naval vessels, with a 2025 defence budget of about $37.3 billion (IISS Military Balance 2026). It played a supporting role in the 2026 Iran war.',
     manpower: {
       active_personnel: field('58,900 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -480,7 +480,7 @@ export const PROFILES = {
   },
 
   'Spain': {
-    overview: 'Spain fields a NATO-integrated force built around amphibious and carrier aviation capability, with deep involvement in European frigate and submarine programmes.',
+    overview: 'Spain fields a NATO-integrated force built around amphibious and carrier aviation capability, with deep involvement in European frigate and submarine programmes. Its forces total about 122,000 active personnel, 274 main battle tanks and 182 fighters, with a 2025 defence budget of about $28.9 billion (IISS Military Balance 2026). Willingness to fight is 34%, and the index records no combat in the past five years.',
     manpower: {
       active_personnel: field('122,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -505,7 +505,7 @@ export const PROFILES = {
   },
 
   'Egypt': {
-    overview: 'Egypt fields the largest navy in Africa and one of the largest air forces in the Middle East and North Africa, anchored by control of the strategic Suez Canal corridor.',
+    overview: 'Egypt fields the largest navy in Africa and one of the largest air forces in the Middle East and North Africa, anchored by control of the strategic Suez Canal corridor. Its forces total about 438,500 active personnel, 2,480 main battle tanks and 294 fighters, on a 2025 defence budget of about $2.3 billion (IISS Military Balance 2026). Military service is mandatory.',
     manpower: {
       active_personnel: field('438,500 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -530,7 +530,7 @@ export const PROFILES = {
   },
 
     'Saudi Arabia': {
-    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military and recorded the highest societal willingness to fight of any country in the current dataset.',
+    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military and recorded the highest societal willingness to fight of any country in the current dataset. Its forces total about 257,000 active personnel, 1,085 main battle tanks and 288 fighters, with a 2025 defence budget of about $72.5 billion (IISS Military Balance 2026). It is treated as a party to the 2026 Iran war and to the fighting with the Houthis in Yemen, which is our own assessment.',
     manpower: {
       active_personnel: field('257,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -555,7 +555,7 @@ export const PROFILES = {
   },
 
     'Poland': {
-    overview: 'Poland fields one of NATO\'s largest active militaries and the highest defence spending as a share of GDP among all NATO members, in the midst of a major rearmament programme.',
+    overview: 'Poland fields one of NATO\'s largest active militaries and the highest defence spending as a share of GDP among all NATO members, in the midst of a major rearmament programme. Its forces total about 173,400 active personnel, 897 main battle tanks and 77 fighters, with a 2025 defence budget of about $33.2 billion (IISS Military Balance 2026). Willingness to fight is 49% in the 2025 NATO survey.',
     manpower: {
       active_personnel: field('173,400 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -580,7 +580,7 @@ export const PROFILES = {
   },
 
   'Taiwan': {
-    overview: 'Taiwan maintains a defence posture increasingly focused on asymmetric warfare - distributed lethality, mobile coastal-defence missiles, and sea-mining - in the face of a potential Chinese invasion.',
+    overview: 'Taiwan maintains a defence posture increasingly focused on asymmetric warfare - distributed lethality, mobile coastal-defence missiles, and sea-mining - in the face of a potential Chinese invasion. Its forces total about 170,600 active personnel, 830 main battle tanks and 323 fighters, with a 2025 defence budget of about $21.2 billion (IISS Military Balance 2026). Mandatory service was extended to one year in 2024.',
     manpower: {
       active_personnel: field('170,600 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -605,7 +605,7 @@ export const PROFILES = {
   },
 
   'Vietnam': {
-    overview: 'Vietnam fields a large, tank-heavy conventional force under its "Four Nos" non-alignment defence policy, with among the highest recorded societal willingness to fight globally.',
+    overview: 'Vietnam fields a large, tank-heavy conventional force under its "Four Nos" non-alignment defence policy, with among the highest recorded societal willingness to fight globally. Its forces total about 450,000 active personnel, 1,379 main battle tanks and 38 naval vessels, with a 2025 defence budget of about $8.4 billion (IISS Military Balance 2026). Military service is mandatory.',
     manpower: {
       active_personnel: field('450,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -630,7 +630,7 @@ export const PROFILES = {
   },
 
     'Thailand': {
-    overview: 'Thailand fields a regional navy built around a rare aircraft carrier, anchoring a "major non-NATO ally" defence relationship with the United States.',
+    overview: 'Thailand fields a regional navy built around a rare aircraft carrier, anchoring a "major non-NATO ally" defence relationship with the United States. Its forces total about 360,850 active personnel, 394 main battle tanks and 70 fighters, with a 2025 defence budget of about $5.8 billion (IISS Military Balance 2026). It had border clashes with Cambodia in 2025.',
     manpower: {
       active_personnel: field('360,850 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -655,7 +655,7 @@ export const PROFILES = {
   },
 
   'Sweden': {
-    overview: 'Sweden maintains a small, technologically advanced professional military built around domestic Gripen fighters and Baltic Sea submarine denial capability, since joining NATO in 2024.',
+    overview: 'Sweden maintains a small, technologically advanced professional military built around domestic Gripen fighters and Baltic Sea submarine denial capability, since joining NATO in 2024. Its forces total about 14,850 active personnel, 110 main battle tanks and 99 fighters, with a 2025 defence budget of about $17.1 billion (IISS Military Balance 2026). Selective conscription has been reinstated, and willingness to fight is 66%, among the highest in NATO.',
     manpower: {
       active_personnel: field('14,850 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -680,7 +680,7 @@ export const PROFILES = {
   },
 
   'Algeria': {
-    overview: 'Algeria fields the Maghreb region\'s largest defence budget, built primarily around Russian-supplied equipment, amid an ongoing regional rivalry with Morocco.',
+    overview: 'Algeria fields the Maghreb region\'s largest defence budget, built primarily around Russian-supplied equipment, amid an ongoing regional rivalry with Morocco. Its forces total about 139,000 active personnel, 1,395 main battle tanks and 99 fighters, with a 2025 defence budget of about $25.2 billion (IISS Military Balance 2026). Military service is mandatory.',
     manpower: {
       active_personnel: field('139,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -705,7 +705,7 @@ export const PROFILES = {
   },
 
   'Canada': {
-    overview: 'Canada fields a modest professional military deeply integrated with US and NATO command structures, with defence spending close to the NATO 2% of GDP target.',
+    overview: 'Canada fields a modest professional military deeply integrated with US and NATO command structures, with defence spending close to the NATO 2% of GDP target. Its forces total about 63,300 active personnel and 89 fighters, with a 2025 defence budget of about $31.2 billion (IISS Military Balance 2026). Willingness to fight is 39% in the 2025 NATO survey.',
     manpower: {
       active_personnel: field('63,300 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -730,7 +730,7 @@ export const PROFILES = {
   },
 
   'Singapore': {
-    overview: 'Singapore maintains one of the highest per-capita defence budgets in the world, sustained through universal National Service and a substantial reserve force.',
+    overview: 'Singapore maintains one of the highest per-capita defence budgets in the world, sustained through universal National Service and a substantial reserve force. Its forces total about 51,000 active personnel, 96 main battle tanks and 99 fighters, with a 2025 defence budget of about $18.0 billion (IISS Military Balance 2026), drawing on National Service conscripts and a large reserve.',
     manpower: {
       active_personnel: field('51,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
