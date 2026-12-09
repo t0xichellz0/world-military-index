@@ -5,7 +5,7 @@ function field(value, url) {
 export const PROFILES = {
 
   'United States': {
-    overview: 'The United States maintains the largest defence budget in the world and a full nuclear triad, with sustained power projection capability across all domains. Its forces total about 1.34 million active personnel, 2,865 fighters and 221 naval vessels (IISS Military Balance 2026), and is a party to the 2026 war with Iran. Willingness to fight is the lowest among the nuclear-armed states in the index (37%).',
+    overview: 'The United States maintains the largest defence budget in the world and a full nuclear triad, with sustained power projection capability across all domains. Its forces total about 1.34 million active personnel, 2,865 fighters and 221 naval vessels (IISS Military Balance 2026), and is a party to the 2026 war with Iran. Willingness to fight is 37%, among the lowest of the nuclear-armed states in the index.',
     manpower: {
       active_personnel: field('1,340,150 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -50,7 +50,7 @@ export const PROFILES = {
       annual_usd: field('$161 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('68.2% (World Values Survey)'),
+      note: field('32% (Gallup International 2023)', 'https://www.gallup-international.com/survey-results-and-news/survey-result/fewer-people-are-willing-to-fight-for-their-country-compared-to-ten-years-ago'),
     },
   },
 
@@ -75,7 +75,7 @@ export const PROFILES = {
       annual_usd: field('$251 billion, 2025 official budget (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('88.6% (World Values Survey)'),
+      note: field('88.6% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -125,7 +125,7 @@ export const PROFILES = {
       annual_usd: field('$44.4 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('56.9% (WIN/Gallup International)'),
+      note: field('62% (Gallup International 2023)', 'https://www.gallup-international.com/survey-results-and-news/survey-result/fewer-people-are-willing-to-fight-for-their-country-compared-to-ten-years-ago'),
     },
   },
 
@@ -150,7 +150,7 @@ export const PROFILES = {
       annual_usd: field('$78.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('76% (Gallup International 2023)', 'https://www.gallup-international.com/survey-results-and-news/survey-result/fewer-people-are-willing-to-fight-for-their-country-compared-to-ten-years-ago'),
+      note: field('68.9% (World Values Survey 2023)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -230,7 +230,7 @@ export const PROFILES = {
   },
 
     'Japan': {
-    overview: 'Japan operates a constitutionally constrained but highly modern self-defence force, non-nuclear, with rising defence spending amid regional tensions with China and North Korea. Its forces total about 247,000 active personnel, 340 fighters and 102 naval vessels, with a 2025 defence budget of about $58.9 billion (IISS Military Balance 2026). Willingness to fight is the lowest in the index (11%).',
+    overview: 'Japan operates a constitutionally constrained but highly modern self-defence force, non-nuclear, with rising defence spending amid regional tensions with China and North Korea. Its forces total about 247,000 active personnel, 340 fighters and 102 naval vessels, with a 2025 defence budget of about $58.9 billion (IISS Military Balance 2026). Willingness to fight is the lowest in the index (13.2%).',
     manpower: {
       active_personnel: field('247,150 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -250,7 +250,7 @@ export const PROFILES = {
       annual_usd: field('$58.9 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('11% (WIN/Gallup International 2014)', 'https://gallup.com.pk/bb_old_site/Polls/180315.pdf'),
+      note: field('13.2% (World Values Survey 2019)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -275,7 +275,7 @@ export const PROFILES = {
       annual_usd: field('$43.8 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('42% (Gallup 2025)'),
+      note: field('67.4% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -325,7 +325,7 @@ export const PROFILES = {
       annual_usd: field('$10.0 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('86% (Gallup International 2023)', 'https://www.gallup-international.com/survey-results-and-news/survey-result/fewer-people-are-willing-to-fight-for-their-country-compared-to-ten-years-ago'),
+      note: field('85.9% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -400,7 +400,7 @@ export const PROFILES = {
       annual_usd: field('$24.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('48% (WIN/Gallup International 2014)', 'https://gallup.com.pk/bb_old_site/Polls/180315.pdf'),
+      note: field('43.9% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -425,7 +425,7 @@ export const PROFILES = {
       annual_usd: field('$15.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('70% (WIN/Gallup International 2014)', 'https://gallup.com.pk/bb_old_site/Polls/180315.pdf'),
+      note: field('86.4% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -450,7 +450,7 @@ export const PROFILES = {
       annual_usd: field('$6.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('74% (Gallup International 2023)', 'https://www.gallup-international.com/survey-results-and-news/survey-result/fewer-people-are-willing-to-fight-for-their-country-compared-to-ten-years-ago'),
+      note: field('72.8% (World Values Survey 2020)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -475,7 +475,7 @@ export const PROFILES = {
       annual_usd: field('$37.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('29% (WIN/Gallup International 2014)', 'https://gallup.com.pk/bb_old_site/Polls/180315.pdf'),
+      note: field('56.9% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -525,12 +525,12 @@ export const PROFILES = {
       annual_usd: field('$2.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('83.9% (World Values Survey 2018)'),
+      note: field('83.9% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
     'Saudi Arabia': {
-    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military and recorded the highest societal willingness to fight of any country in the current dataset. Its forces total about 257,000 active personnel, 1,085 main battle tanks and 288 fighters, with a 2025 defence budget of about $72.5 billion (IISS Military Balance 2026). It is treated as a party to the 2026 Iran war and to the fighting with the Houthis in Yemen, which is our own assessment.',
+    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military and recorded among the highest societal willingness to fight in the index. Its forces total about 257,000 active personnel, 1,085 main battle tanks and 288 fighters, with a 2025 defence budget of about $72.5 billion (IISS Military Balance 2026). It is treated as a party to the 2026 Iran war and to the fighting with the Houthis in Yemen, which is our own assessment.',
     manpower: {
       active_personnel: field('257,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -600,7 +600,7 @@ export const PROFILES = {
       annual_usd: field('$21.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('73% (Institute for National Defense and Security Research 2025)'),
+      note: field('77% (World Values Survey 2019)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -625,7 +625,7 @@ export const PROFILES = {
       annual_usd: field('$8.4 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('89% (WIN/Gallup International 2014)', 'https://gallup.com.pk/bb_old_site/Polls/180315.pdf'),
+      note: field('96.4% (World Values Survey 2020)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -650,7 +650,7 @@ export const PROFILES = {
       annual_usd: field('$5.8 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('50% (placeholder, V-Dem electoral autocracy default; no independent survey data available)'),
+      note: field('67.7% (World Values Survey 2018)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
@@ -750,7 +750,7 @@ export const PROFILES = {
       annual_usd: field('$18.0 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('50% (placeholder, V-Dem electoral autocracy default; no independent survey data available)'),
+      note: field('74.3% (World Values Survey 2020)', 'https://www.worldvaluessurvey.org/WVSOnline.jsp'),
     },
   },
 
