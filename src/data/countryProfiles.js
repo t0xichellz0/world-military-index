@@ -25,7 +25,7 @@ export const PROFILES = {
       annual_usd: field('$921 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('37% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('37% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -175,7 +175,7 @@ export const PROFILES = {
       annual_usd: field('$94.3 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('42% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('42% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -200,7 +200,7 @@ export const PROFILES = {
       annual_usd: field('$70.0 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('42% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('42% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -225,7 +225,7 @@ export const PROFILES = {
       annual_usd: field('$107 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('27% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('27% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -300,7 +300,7 @@ export const PROFILES = {
       annual_usd: field('$21.5 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('88% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('88% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -375,7 +375,7 @@ export const PROFILES = {
       annual_usd: field('$40.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('25% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('25% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -500,7 +500,7 @@ export const PROFILES = {
       annual_usd: field('$28.9 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('34% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('34% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -575,7 +575,7 @@ export const PROFILES = {
       annual_usd: field('$33.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('49% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('49% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -675,7 +675,7 @@ export const PROFILES = {
       annual_usd: field('$17.1 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('66% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('66% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 
@@ -725,7 +725,7 @@ export const PROFILES = {
       annual_usd: field('$31.2 billion, 2025 (IISS Military Balance 2026)'),
     },
     willingness: {
-      note: field('39% (Andžāns, Pupčenoks and Ģērmanis 2026, ISBN 978-9934-9317-9-6)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
+      note: field('39% (Rīga Stradiņš University/Center for Geopolitical Studies 2026)', 'https://www.geopolitics.center/outputs/public-trust-in-nato-and-defence-institutions-perceptions-of-russia-and-w'),
     },
   },
 

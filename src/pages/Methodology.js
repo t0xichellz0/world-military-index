@@ -1,6 +1,5 @@
 import React from 'react';
 import PageLogo from '../components/PageLogo';
-import { DRONE_SCALE } from '../data/droneScale';
 
 const CATEGORIES = [
   { title: 'Military Personnel', weight: '20%', desc: 'This category score is based on the size of active military personnel (excluding voluntary organisations and reserve forces) and the presence of conscription. The country with the largest armed forces receives 17 points, with other countries receiving points in proportion to the maximum. Countries with an active conscription system, reflecting the potential for a broader pool of militarily trained citizens and greater mobilisation capacity, receive an additional 3 points.' },
@@ -61,38 +60,6 @@ export default function Methodology() {
       <div style={{
         background: '#ffffff', borderTop: '2px solid #1a1a1a',
         padding: '20px 2px 0', marginBottom: 40
-      }}>
-        <div style={{ fontSize: 12, letterSpacing: 2.5, color: '#1a1a1a', fontWeight: 700, marginBottom: 14, textTransform: 'uppercase' }}>
-          Conventional Arms: Drone Score
-        </div>
-        <div style={{ fontSize: 15, color: '#333', lineHeight: 1.8, marginTop: 0 }}>
-          Given the absence of a widely accepted, standardised measure of military drone capabilities, the World Military Index uses its own assessment framework. Accordingly, we assess each country's drone capabilities within the conventional arms category. Each country receives a drone grade from 0 to 10: 0 for no identifiable military drone capability and 10 (equivalent to 6.25 points) for mass production and broad, systematic use in intense, large-scale warfare, where drones are a central combat instrument.
-        </div>
-        <div style={{ marginTop: 14, overflowX: 'auto' }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14, color: '#444', lineHeight: 1.6 }}>
-            <thead>
-              <tr style={{ textAlign: 'left', borderBottom: '2px solid #1a1a1a' }}>
-                <th style={{ padding: '6px 10px' }}>Points</th>
-                <th style={{ padding: '6px 10px' }}>Capability level</th>
-                <th style={{ padding: '6px 10px' }}>Description</th>
-              </tr>
-            </thead>
-            <tbody>
-              {DRONE_SCALE.map(r => (
-                <tr key={r[0]} style={{ borderBottom: '1px solid #eee' }}>
-                  <td style={{ padding: '6px 10px', fontWeight: 700 }}>{r[0]}</td>
-                  <td style={{ padding: '6px 10px', whiteSpace: 'nowrap' }}>{r[1]}</td>
-                  <td style={{ padding: '6px 10px' }}>{r[2]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <div style={{
-        background: '#ffffff', borderTop: '2px solid #1a1a1a',
-        padding: '20px 2px 0'
       }}>
         <div style={{ fontSize: 12, letterSpacing: 2.5, color: '#1a1a1a', fontWeight: 700, marginBottom: 14, textTransform: 'uppercase' }}>
           Caveats
