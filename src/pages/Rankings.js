@@ -32,11 +32,8 @@ export default function Rankings({ countryName, onOpen, onBack }) {
           <p style={{ margin: '0 0 14px' }}>
             The World Military Index ranks countries by military power. It uses a transparent methodology that combines cumulative scores across a broad range of categories, including military personnel, conventional arms (including drones), nuclear arsenal, recent combat experience, defence budget, and societal willingness to fight.
           </p>
-          <p style={{ margin: '0 0 14px' }}>
-            Other factors - such as military training, command and control, intelligence and counterintelligence, reconnaissance, logistics, civilian-military cooperation, and alliances - matter and can be decisive in minor and major wars, but are difficult to quantify.
-          </p>
           <p style={{ margin: 0 }}>
-            Ultimately, one only truly knows a country’s military worth after a war ends.
+            It is a transparent, research-based global assessment of military power that integrates material capabilities, combat experience, and human factors. The World Military Index goes beyond traditional inventories of military personnel and equipment by incorporating nuclear deterrence, military drone capabilities, recent combat experience, and societal willingness to fight.
           </p>
         </div>
       </PageLogo>
