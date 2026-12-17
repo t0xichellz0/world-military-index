@@ -305,7 +305,7 @@ export const PROFILES = {
   },
 
    'Pakistan': {
-    overview: 'Pakistan fields a large conventional force backed by a confirmed nuclear arsenal and among the highest societal willingness to fight recorded globally. Its forces total about 660,000 active personnel, 2,577 main battle tanks and 375 fighters, with a 2025 defence budget of about $10.0 billion (IISS Military Balance 2026). It has been engaged in war-level fighting on the Afghan border since October 2025.',
+    overview: 'Pakistan fields a large conventional force backed by a confirmed nuclear arsenal. Its forces total about 660,000 active personnel, 2,577 main battle tanks and 375 fighters, with a 2025 defence budget of about $10.0 billion (IISS Military Balance 2026). It has been engaged in war-level fighting on the Afghan border since October 2025.',
     manpower: {
       active_personnel: field('660,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -530,7 +530,7 @@ export const PROFILES = {
   },
 
     'Saudi Arabia': {
-    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military and recorded among the highest societal willingness to fight in the index. Its forces total about 257,000 active personnel, 1,085 main battle tanks and 288 fighters, with a 2025 defence budget of about $72.5 billion (IISS Military Balance 2026). It is treated as a party to the 2026 Iran war and to the fighting with the Houthis in Yemen, which is our own assessment.',
+    overview: 'Saudi Arabia fields the Gulf region\'s most heavily funded military. Its forces total about 257,000 active personnel, 1,085 main battle tanks and 288 fighters, with a 2025 defence budget of about $72.5 billion (IISS Military Balance 2026). It is treated as a party to the 2026 Iran war and to the fighting with the Houthis in Yemen, which is our own assessment.',
     manpower: {
       active_personnel: field('257,000 (IISS Military Balance 2026)'),
       conscription: field('No'),
@@ -605,7 +605,7 @@ export const PROFILES = {
   },
 
   'Vietnam': {
-    overview: 'Vietnam fields a large, tank-heavy conventional force under its "Four Nos" non-alignment defence policy, with among the highest recorded societal willingness to fight globally. Its forces total about 450,000 active personnel, 1,379 main battle tanks and 38 naval vessels, with a 2025 defence budget of about $8.4 billion (IISS Military Balance 2026). Military service is mandatory.',
+    overview: 'Vietnam fields a large, tank-heavy conventional force under its "Four Nos" non-alignment defence policy. Its forces total about 450,000 active personnel, 1,379 main battle tanks and 38 naval vessels, with a 2025 defence budget of about $8.4 billion (IISS Military Balance 2026). Military service is mandatory.',
     manpower: {
       active_personnel: field('450,000 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
@@ -655,7 +655,7 @@ export const PROFILES = {
   },
 
   'Sweden': {
-    overview: 'Sweden maintains a small, technologically advanced professional military built around domestic Gripen fighters and Baltic Sea submarine denial capability, since joining NATO in 2024. Its forces total about 14,850 active personnel, 110 main battle tanks and 99 fighters, with a 2025 defence budget of about $17.1 billion (IISS Military Balance 2026). Selective conscription has been reinstated, and willingness to fight is 66%, among the highest in NATO.',
+    overview: 'Sweden maintains a small, technologically advanced professional military built around domestic Gripen fighters and Baltic Sea submarine denial capability, since joining NATO in 2024. Its forces total about 14,850 active personnel, 110 main battle tanks and 99 fighters, with a 2025 defence budget of about $17.1 billion (IISS Military Balance 2026). Selective conscription has been reinstated, and willingness to fight is 66%.',
     manpower: {
       active_personnel: field('14,850 (IISS Military Balance 2026)'),
       conscription: field('Yes'),
